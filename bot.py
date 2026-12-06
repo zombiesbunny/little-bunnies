@@ -31,7 +31,43 @@ def dividir_texto(texto, limite=1900):
 
 async def main():
     if "COLOQUE AQUI" in TUTORIAL:
-        raise ValueError("Adicione seu tutorial antes de executar")
+        raise ValueError("୨୧・**como começar a dar rolls** ・୨୧
+
+╭・01 — primeiro ative o limroul
+
+`$limroul 1 1 1 1`
+
+│ 02 — utilize seus rolls iniciais
+
+`$wa` ou `$ha` ou `$ma`
+
+faça 8 rolls utilizando o comando de sua preferência
+
+│ 03 — depois utilize o daily
+
+`$daily`
+
+│ 04 — agora utilize seus rolls disponíveis
+
+`$rolls`
+
+│ 05 — faça mais 8 rolls
+
+`$wa` ou `$ha` ou `$ma`
+
+╰・♡ você não precisa utilizar necessariamente o `$wa` cada comando possui uma categoria diferente
+
+`$wa` — personagens femininas de animes e mangás
+
+`$ha` — personagens masculinos de animes e mangás
+
+`$ma` — personagens de ambos os gêneros
+
+`$wg` — personagens femininas de jogos
+
+`$hg` — personagens masculinos de jogos
+
+`$mg` — personagens de ambos os gêneros em jogos")
 
     client = discord.Client(
         intents=discord.Intents.none()
