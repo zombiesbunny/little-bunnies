@@ -3,7 +3,8 @@ name: Little Bunnies - Limpeza diaria
 
 on:
   schedule:
-    - cron: "3 3 * * *"
+    - cron: "3 0 * * *"
+      timezone: "America/Sao_Paulo"
 
   workflow_dispatch:
 
